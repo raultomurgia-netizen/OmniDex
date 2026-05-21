@@ -1,0 +1,22 @@
+{
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "build:android:apk": "eas build -p android --profile preview"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "latest",
+    "expo": "latest",
+    "expo-camera": "latest",
+    "expo-file-system": "latest",
+    "react": "latest",
+    "react-native": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "typescript": "latest",
+    "eas-cli": "latest"
+  },
+  "private": true,
+  "name": "omnidex"
+}

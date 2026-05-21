@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "OmniDex",
+    "slug": "omnidex",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.tomurgia.omnidex",
+      "permissions": [
+        "CAMERA"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#c71f2d"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.tomurgia.omnidex",
+      "infoPlist": {
+        "NSCameraUsageDescription": "OmniDex nutzt die Kamera, um Objekte, Pflanzen, Tiere und Sammelbilder zu erkennen."
+      }
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "OmniDex nutzt die Kamera zum Scannen."
+        }
+      ]
+    ]
+  }
+}
